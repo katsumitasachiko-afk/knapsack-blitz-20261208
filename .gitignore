@@ -1,0 +1,11 @@
+# Coordinator inputs and recorded sessions stay in the workspace.
+competition.json
+requirements.json
+leaderboard.json
+oc-prompt.txt
+*.jsonl
+
+# Interpreter caches and local environments are not source deliverables.
+__pycache__/
+*.py[cod]
+.venv/
